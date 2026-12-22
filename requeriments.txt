@@ -1,0 +1,18 @@
+
+# API e servidor
+fastapi
+uvicorn[standard]
+
+# Configuracoes e validacao
+pydantic-settings
+python-dotenv
+
+# Banco de dados PostgreSQL
+sqlalchemy
+psycopg[binary]
+
+# Comunicacao HTTP com provedores de IA
+httpx
+
+# Testes automatizados
+pytest
