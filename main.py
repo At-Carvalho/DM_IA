@@ -1,23 +1,16 @@
 
-import fastapi
-import sqlalchemy
-import psycopg
-import httpx
-import pydantic
-import pytest
+from app.database.connection import verify_connection
 
 
 def main():
-    print("AI Dungeon Master")
-    print("-------------------------")
-    print(f"FastAPI: {fastapi.__version__}")
-    print(f"SQLAlchemy: {sqlalchemy.__version__}")
-    print(f"Psycopg: {psycopg.__version__}")
-    print(f"HTTPX: {httpx.__version__}")
-    print(f"Pydantic: {pydantic.__version__}")
-    print(f"Pytest: {pytest.__version__}")
-    print("-------------------------")
-    print("Dependencias carregadas com sucesso!")
+    print("Testando conexao com PostgreSQL...")
+
+    try:
+        verify_connection()
+        print("Conexao estabelecida com sucesso!")
+    except Exception as error:
+        print("Falha ao conectar com o banco de dados.")
+        print(f"Erro: {error}")
 
 
 if __name__ == "__main__":
