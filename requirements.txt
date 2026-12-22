@@ -16,3 +16,6 @@ httpx
 
 # Testes automatizados
 pytest
+
+# Migracoes do banco de dados
+alembic
